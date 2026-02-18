@@ -1,0 +1,209 @@
+.statistics-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stats-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.stats-card h3 {
+  margin: 0 0 16px 0;
+  color: #2c3e50;
+  font-size: 15px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #3498db;
+}
+
+.stats-card h4 {
+  margin: 16px 0 12px 0;
+  color: #7f8c8d;
+  font-size: 13px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.stat-item {
+  border-radius: 10px;
+  padding: 16px;
+  text-align: center;
+  color: white;
+}
+
+.stat-item.blue { background: linear-gradient(135deg, #667eea, #764ba2); }
+.stat-item.purple { background: linear-gradient(135deg, #f093fb, #f5576c); }
+.stat-item.green { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+.stat-item.orange { background: linear-gradient(135deg, #fa709a, #fee140); }
+
+.stat-value {
+  display: block;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.stat-label {
+  font-size: 11px;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.locomotive-card {
+  border-left: 4px solid #3498db;
+}
+
+.locomotive-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+.info-row span:first-child {
+  color: #7f8c8d;
+}
+
+.info-row.highlight {
+  background: #e8f4fc;
+  margin: 0 -20px;
+  padding: 10px 20px;
+  border-bottom: none;
+}
+
+.wear-section {
+  margin-top: 10px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.wear-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.wear-badge.low { background: #d4edda; color: #155724; }
+.wear-badge.medium { background: #fff3cd; color: #856404; }
+.wear-badge.high { background: #f8d7da; color: #721c24; }
+
+.wear-bar-container {
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 3px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.wear-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.5s ease;
+}
+
+.wear-bar-fill.low { background: #27ae60; }
+.wear-bar-fill.medium { background: #f39c12; }
+.wear-bar-fill.high { background: #e74c3c; }
+
+.branch-visits {
+  margin-top: 16px;
+}
+
+.branch-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.branch-name {
+  width: 120px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #7f8c8d;
+}
+
+.branch-bar {
+  flex: 1;
+  height: 10px;
+  background: #ecf0f1;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.branch-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3498db, #2980b9);
+  border-radius: 5px;
+}
+
+.branch-count {
+  width: 35px;
+  text-align: right;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.top-stations {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.station-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.station-item:hover {
+  background: #e8f4fc;
+}
+
+.station-rank {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 12px;
+  margin-right: 12px;
+}
+
+.station-name {
+  flex: 1;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.station-count {
+  color: #3498db;
+  font-weight: 600;
+  font-size: 13px;
+}

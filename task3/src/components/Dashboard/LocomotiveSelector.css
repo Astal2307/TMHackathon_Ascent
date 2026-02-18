@@ -1,0 +1,86 @@
+.locomotive-selector {
+  margin-top: 10px;
+}
+
+.locomotive-selector label {
+  display: block;
+  margin-bottom: 14px;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.locomotive-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 4px;
+}
+
+.locomotive-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 13px;
+  position: relative;
+}
+
+.locomotive-btn:hover {
+  border-color: #3498db;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.15);
+}
+
+.locomotive-btn.active {
+  border-color: #3498db;
+  background: linear-gradient(135deg, #e8f4fc, #fff);
+  box-shadow: 0 2px 8px rgba(52, 152, 219, 0.2);
+}
+
+.locomotive-btn.all {
+  background: linear-gradient(135deg, #f8f9fa, #fff);
+}
+
+.locomotive-btn.all.active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border-color: transparent;
+}
+
+.locomotive-btn.wear-high { border-left: 4px solid #e74c3c; }
+.locomotive-btn.wear-medium { border-left: 4px solid #f39c12; }
+.locomotive-btn.wear-low { border-left: 4px solid #27ae60; }
+
+.loco-icon {
+  font-size: 18px;
+}
+
+.loco-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.loco-number {
+  color: #7f8c8d;
+  font-size: 12px;
+}
+
+.wear-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-left: auto;
+}
+
+.wear-indicator.low { background: #27ae60; }
+.wear-indicator.medium { background: #f39c12; }
+.wear-indicator.high { background: #e74c3c; }
+.wear-indicator.unknown { background: #95a5a6; }

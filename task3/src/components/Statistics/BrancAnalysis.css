@@ -1,0 +1,159 @@
+.branch-analysis {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.analysis-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.analysis-card h4 {
+  margin: 0 0 16px 0;
+  color: #2c3e50;
+  font-size: 15px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #2ecc71;
+}
+
+.terminal-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.terminal-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.terminal-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.terminal-rank {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.terminal-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.terminal-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #2c3e50;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.terminal-stats {
+  font-size: 12px;
+  color: #7f8c8d;
+  margin-top: 2px;
+}
+
+.terminal-bar {
+  width: 80px;
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 3px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.terminal-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border-radius: 3px;
+}
+
+.branches-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.branch-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.branch-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.branch-indicator {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.branch-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #2c3e50;
+  flex: 1;
+}
+
+.branch-stations-count {
+  font-size: 12px;
+  color: #7f8c8d;
+  background: #e0e0e0;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.branch-route {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.route-station {
+  background: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  color: #2c3e50;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.route-arrow {
+  color: #3498db;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.route-more {
+  color: #7f8c8d;
+  font-size: 11px;
+  font-style: italic;
+}
